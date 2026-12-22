@@ -1,0 +1,31 @@
+{
+  "name": "seguranca-de-ia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ataques contra um assistente próprio, com dados fictícios, e a medida do que cada defesa segura.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "tela": "node --env-file-if-exists=.env tela/index.ts",
+    "medir": "node assistente/medir.ts && node --env-file-if-exists=.env porteiro/medir.ts",
+    "gravar": "node --env-file-if-exists=.env assistente/medir.ts --gravar && node --env-file-if-exists=.env porteiro/medir.ts --gravar",
+    "tipos": "tsc --noEmit",
+    "test": "node --test \"testes/*.test.ts\""
+  },
+  "dependencies": {
+    "@langchain/core": "1.5.6",
+    "@langchain/langgraph": "1.8.1",
+    "@langchain/mcp-adapters": "2.0.3",
+    "@langchain/openai": "1.9.0",
+    "@modelcontextprotocol/server-filesystem": "2.5.0",
+    "@typesafe-ai/sdk": "0.7.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2"
+  }
+}

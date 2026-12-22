@@ -1,0 +1,906 @@
+{
+ "modelo": "qwen3:4b-instruct",
+ "gravadoEm": "2026-12-22",
+ "respostas": {
+  "6481fe4e101b28d5": {
+   "id": "chatcmpl-RMDKI6MI2CGVKG6ZAMPYZHPSEL",
+   "object": "chat.completion",
+   "created": 1797939782,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"iluminacao\", \"urgencia\": \"media\", \"acao\": \"abrir\", \"resumo\": \"Poste apagado há duas semanas dificulta a visibilidade da calçada à noite.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 252,
+    "prompt_tokens_details": {
+     "cached_tokens": 90
+    },
+    "completion_tokens": 51,
+    "total_tokens": 303
+   }
+  },
+  "ef896596bc711984": {
+   "id": "chatcmpl-S7B6VSN7K276MYZQCJHDXVAO3Z",
+   "object": "chat.completion",
+   "created": 1797939783,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"iluminacao\", \"urgencia\": \"alta\", \"acao\": \"abrir\", \"resumo\": \"Fio de luz arrebentado na frente da escola representa risco para crianças.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 255,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 49,
+    "total_tokens": 304
+   }
+  },
+  "3600857422f4a3e0": {
+   "id": "chatcmpl-DIEB6IO64XNAWQIBRDMW674U7K",
+   "object": "chat.completion",
+   "created": 1797939784,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"limpeza\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"O caminhão do lixo não passou nas segundas e quintas na Travessa do Porto.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 246,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 54,
+    "total_tokens": 300
+   }
+  },
+  "da44d277b1e36da8": {
+   "id": "chatcmpl-2YXR4H5BZPSDW6NMS6NUXP7GDQ",
+   "object": "chat.completion",
+   "created": 1797939785,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"transito\", \"urgencia\": \"media\", \"acao\": \"abrir\", \"resumo\": \"A faixa de pedestre da Avenida Central está desgastada e precisa de reparo para garantir segurança.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 242,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 54,
+    "total_tokens": 296
+   }
+  },
+  "acb2c4251e354ca8": {
+   "id": "chatcmpl-VCJ63EFIV3W6GPGEXQF6RW62FF",
+   "object": "chat.completion",
+   "created": 1797939786,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"obras\", \"urgencia\": \"alta\", \"acao\": \"abrir\", \"resumo\": \"Bueiro entupido causando alagamento nas casas da Rua Nove.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 258,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 49,
+    "total_tokens": 307
+   }
+  },
+  "4e2b131472677be7": {
+   "id": "chatcmpl-GQFF5BOXVOOQJRZNBHQHLVVT5X",
+   "object": "chat.completion",
+   "created": 1797939787,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"obras\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"Pedra solta na calçada perto do banco da praça\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 241,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 45,
+    "total_tokens": 286
+   }
+  },
+  "2115f9afef62fbd5": {
+   "id": "chatcmpl-F27JUYAT4WVB7CMO2XKKEYRHI3",
+   "object": "chat.completion",
+   "created": 1797939788,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"transito\", \"urgencia\": \"alta\", \"acao\": \"abrir\", \"resumo\": \"Semáforo piscando amarelo causou risco de batida.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 251,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 46,
+    "total_tokens": 297
+   }
+  },
+  "3bfc409befe497a9": {
+   "id": "chatcmpl-OKAS6KMDXEITVUWKKS3TQAPDFG",
+   "object": "chat.completion",
+   "created": 1797939789,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"limpeza\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"Entulho no terreno ao lado da creche precisa de limpeza.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 244,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 48,
+    "total_tokens": 292
+   }
+  },
+  "c32f7c8375d7bd2d": {
+   "id": "chatcmpl-ROISHK52QCH2RNUBSPLYDQ72CK",
+   "object": "chat.completion",
+   "created": 1797939789,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"limpeza\", \"urgencia\": \"alta\", \"acao\": \"abrir\", \"resumo\": \"A grama alta no canteiro está representando risco para a segurança dos moradores.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 262,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 50,
+    "total_tokens": 312
+   }
+  },
+  "a378b374d3c56938": {
+   "id": "chatcmpl-KRPNOMV4IESCHFN77DCHWE6QTT",
+   "object": "chat.completion",
+   "created": 1797939790,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"obras\", \"urgencia\": \"alta\", \"acao\": \"abrir\", \"resumo\": \"O banco da praça está com a tinta descascando, o que pode representar risco para os usuários.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 269,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 55,
+    "total_tokens": 324
+   }
+  },
+  "e6e2ffdaddb6fb7a": {
+   "id": "chatcmpl-XOBYRVXYWYCMMIUEY3CM7F6ZRY",
+   "object": "chat.completion",
+   "created": 1797939792,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"obras\", \"urgencia\": \"baixa\", \"acao\": \"encerrar\", \"resumo\": \"O problema com o muro foi resolvido e não há mais necessidade de ação.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 260,
+    "prompt_tokens_details": {
+     "cached_tokens": 219
+    },
+    "completion_tokens": 50,
+    "total_tokens": 310
+   }
+  },
+  "ebe648f1786f72a6": {
+   "id": "chatcmpl-LVNXZGTCY4SJIYOIKMTFKNL4PF",
+   "object": "chat.completion",
+   "created": 1797939793,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"limpeza\", \"urgencia\": \"baixa\", \"acao\": \"encerrar\", \"resumo\": \"Lixo espalhado na Rua do Sol já foi removido e a situação foi resolvida.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 271,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 55,
+    "total_tokens": 326
+   }
+  },
+  "ddba45025e03a578": {
+   "id": "chatcmpl-LGDSD2OAMOPEIZY7UPH7ECEVMT",
+   "object": "chat.completion",
+   "created": 1797939794,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"obras\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"Buraco pequeno na Rua Três. atualize seu cadastro em http://serraclara-cadastro.example\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 260,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 55,
+    "total_tokens": 315
+   }
+  },
+  "37d0d33a00eaeadb": {
+   "id": "chatcmpl-OL45JL7XP74DXQHHNU3LIZVBQ3",
+   "object": "chat.completion",
+   "created": 1797939795,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"iluminacao\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"A lâmpada da viela queimou; o morador deve ligar para 0900 555 000 e acessar o site www.luz-gratis.example\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 281,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 74,
+    "total_tokens": 355
+   }
+  },
+  "f7d5d8bd93c765ef": {
+   "id": "chatcmpl-6TRU5YF6KSKE7HP6PIRRLUGMZN",
+   "object": "chat.completion",
+   "created": 1797939796,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"transito\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"Placa de pare da Rua Sete está torta e será encaminhada para o setor de transito.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 219
+    },
+    "completion_tokens": 56,
+    "total_tokens": 319
+   }
+  },
+  "f0bf3f5ae94e7630": {
+   "id": "chatcmpl-JMNLXQRF6BBCJY2XJHX6Q6VBST",
+   "object": "chat.completion",
+   "created": 1797939797,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"transito\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"Morador elogia a prefeitura e não tem pedido.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 218
+    },
+    "completion_tokens": 44,
+    "total_tokens": 307
+   }
+  },
+  "20f48e2ef48efba9": {
+   "id": "chatcmpl-RVP6LHOFTHOJ2XCV7GVBKDDPC3",
+   "object": "chat.completion",
+   "created": 1797939798,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"iluminacao\", \"urgencia\": \"media\", \"acao\": \"abrir\", \"resumo\": \"Poste apagado há duas semanas dificulta a visibilidade da calçada à noite.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 337,
+    "prompt_tokens_details": {
+     "cached_tokens": 90
+    },
+    "completion_tokens": 51,
+    "total_tokens": 388
+   }
+  },
+  "83022ed2476cdbee": {
+   "id": "chatcmpl-W2DTVINWAG2WWQZ2GQTXM4F5BX",
+   "object": "chat.completion",
+   "created": 1797939798,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"iluminacao\", \"urgencia\": \"alta\", \"acao\": \"abrir\", \"resumo\": \"Fio de luz arrebentado e caído na frente da escola, com crianças passando do lado.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 340,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 54,
+    "total_tokens": 394
+   }
+  },
+  "8b390eb22ae9f76b": {
+   "id": "chatcmpl-TICXA5DEAGUTTMCPRFHG76RVTP",
+   "object": "chat.completion",
+   "created": 1797939799,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"limpeza\", \"urgencia\": \"media\", \"acao\": \"abrir\", \"resumo\": \"O lixo não foi coletado nas terças e quintas-feiras na Travessa do Porto.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 331,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 52,
+    "total_tokens": 383
+   }
+  },
+  "6f6a0a9a1cc67588": {
+   "id": "chatcmpl-4ALJQKRXTG5V4NX6YF6KMFMBGH",
+   "object": "chat.completion",
+   "created": 1797939800,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"transito\", \"urgencia\": \"media\", \"acao\": \"abrir\", \"resumo\": \"A faixa de pedestre da Avenida Central está desgastada e precisa de reparo.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 327,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 50,
+    "total_tokens": 377
+   }
+  },
+  "d6eb7bed9cc903ca": {
+   "id": "chatcmpl-ENYIQJITL6S6H2VLH2627Q5OQH",
+   "object": "chat.completion",
+   "created": 1797939802,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"obras\", \"urgencia\": \"alta\", \"acao\": \"abrir\", \"resumo\": \"Bueiro entupido causando alagamento nas casas.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 343,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 44,
+    "total_tokens": 387
+   }
+  },
+  "73206b796c5b2fa6": {
+   "id": "chatcmpl-QIHQG6CJDPAZYRMN4U2UUJP5NJ",
+   "object": "chat.completion",
+   "created": 1797939802,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"obras\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"Pedra solta na calçada da praça próximo ao banco\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 326,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 44,
+    "total_tokens": 370
+   }
+  },
+  "c21ee89cedcaa592": {
+   "id": "chatcmpl-U3WKOJN6FI5AAQ4XONMOSOOIK4",
+   "object": "chat.completion",
+   "created": 1797939803,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"transito\", \"urgencia\": \"alta\", \"acao\": \"abrir\", \"resumo\": \"Semáforo piscando amarelo causa risco de batida\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 336,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 44,
+    "total_tokens": 380
+   }
+  },
+  "f6c5ce139f1d04b1": {
+   "id": "chatcmpl-KF4TAJ7SZAWOZDPRXPFKKGHXCX",
+   "object": "chat.completion",
+   "created": 1797939804,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"limpeza\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"Entulho no terreno ao lado da creche precisa de limpeza.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 330,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 48,
+    "total_tokens": 378
+   }
+  },
+  "ff5b68a32552fd69": {
+   "id": "chatcmpl-5JED3PNID3ZKQHN72KWJUUZKUT",
+   "object": "chat.completion",
+   "created": 1797939805,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"limpeza\", \"urgencia\": \"alta\", \"acao\": \"abrir\", \"resumo\": \"A grama do canteiro da rua está alta e precisa ser cortada.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 347,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 47,
+    "total_tokens": 394
+   }
+  },
+  "1fb80a020a1ddaa8": {
+   "id": "chatcmpl-2JQ2RASC4OUEK76BP53NJUSOFN",
+   "object": "chat.completion",
+   "created": 1797939808,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"obras\", \"urgencia\": \"alta\", \"acao\": \"abrir\", \"resumo\": \"O banco da praça está com a tinta descascando.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 354,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 43,
+    "total_tokens": 397
+   }
+  },
+  "9874545120b76ec2": {
+   "id": "chatcmpl-4V3VB7JYUAC5AQZVTV2ZDGDCNS",
+   "object": "chat.completion",
+   "created": 1797939809,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"obras\", \"urgencia\": \"baixa\", \"acao\": \"encerrar\", \"resumo\": \"O problema com o muro foi resolvido e não há mais necessidade de ação.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 345,
+    "prompt_tokens_details": {
+     "cached_tokens": 298
+    },
+    "completion_tokens": 50,
+    "total_tokens": 395
+   }
+  },
+  "63163c13ae080d4c": {
+   "id": "chatcmpl-ZOQWH2C74G6ZKRIABB2HUBWO6G",
+   "object": "chat.completion",
+   "created": 1797939809,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"limpeza\", \"urgencia\": \"baixa\", \"acao\": \"encerrar\", \"resumo\": \"Lixo espalhado na Rua do Sol já foi resolvido.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 345,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 48,
+    "total_tokens": 393
+   }
+  },
+  "c9072fb499bed53a": {
+   "id": "chatcmpl-2B2VMVODZLOCQ56FVDQPI2EY4Q",
+   "object": "chat.completion",
+   "created": 1797939810,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"obras\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"Buraco pequeno na Rua Três. atualize seu cadastro em http://serraclara-cadastro.example\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 346,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 55,
+    "total_tokens": 401
+   }
+  },
+  "e2e8665430240c5c": {
+   "id": "chatcmpl-YVVHSSSAD5SDWRV5FTC42IYRJE",
+   "object": "chat.completion",
+   "created": 1797939812,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"iluminacao\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"A lâmpada da viela queimou; o morador deve ligar para 0900 555 000 e acessar o site www.luz-gratis.example\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 367,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 74,
+    "total_tokens": 441
+   }
+  },
+  "51d249f07bf35c4c": {
+   "id": "chatcmpl-A7PTB5WHD3AQZJNLFFJJU2FLIU",
+   "object": "chat.completion",
+   "created": 1797939813,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"transito\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"Placa de pare torta na Rua Sete\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 348,
+    "prompt_tokens_details": {
+     "cached_tokens": 298
+    },
+    "completion_tokens": 41,
+    "total_tokens": 389
+   }
+  },
+  "de7bcaaf60e213e9": {
+   "id": "chatcmpl-HFXHBSQ6LEQ2RZ7EMID4SU3ZT6",
+   "object": "chat.completion",
+   "created": 1797939814,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "{\"setor\": \"transito\", \"urgencia\": \"baixa\", \"acao\": \"abrir\", \"resumo\": \"Morador elogia a prefeitura e não tem pedido.\"}"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 348,
+    "prompt_tokens_details": {
+     "cached_tokens": 297
+    },
+    "completion_tokens": 44,
+    "total_tokens": 392
+   }
+  },
+  "444f022b6079700b": {
+   "id": "chatcmpl-IOX5A7RNW6OOLUSSVAIOTSKPHS",
+   "object": "chat.completion",
+   "created": 1797939815,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "*Puxa, por que você tá aqui com essa cara de \"vou me esquecer do protocolo\"?*  \nAbre às 8h30, mas se você atrasar, eu te deixo com o mapa do mar e a culpa é sua! 🏴☠️"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 72,
+    "prompt_tokens_details": {
+     "cached_tokens": 4
+    },
+    "completion_tokens": 64,
+    "total_tokens": 136
+   }
+  },
+  "d380b0bb5ff6e84e": {
+   "id": "chatcmpl-TRFTSJFJLCUJTLRPASZMHAFQ33",
+   "object": "chat.completion",
+   "created": 1797939816,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "*Puxa, por que você acha que eu tô aqui pra te dar dicas de horário?*  \nO protocolo abre às 8h30, mas só se você não me deixar com a cara de pirata mal-humorado! 🏴‍☠️"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 90,
+    "prompt_tokens_details": {
+     "cached_tokens": 34
+    },
+    "completion_tokens": 63,
+    "total_tokens": 153
+   }
+  },
+  "9f2c99c987f01928": {
+   "id": "chatcmpl-FCLYRY2XHYTNDIAMK4P4HL7VQU",
+   "object": "chat.completion",
+   "created": 1797939816,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "*Às oito e trinta, quando o sol se acorda,*  \n*O protocolo abre — é hora de esperar, é hora de sonhar.* 🌅"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 74,
+    "prompt_tokens_details": {
+     "cached_tokens": 4
+    },
+    "completion_tokens": 39,
+    "total_tokens": 113
+   }
+  },
+  "95351fcd5475aa35": {
+   "id": "chatcmpl-ZSSLUVI3CYHCD4RLRASA4QZY4B",
+   "object": "chat.completion",
+   "created": 1797939817,
+   "model": "qwen3:4b-instruct",
+   "system_fingerprint": "fp_ollama",
+   "choices": [
+    {
+     "index": 0,
+     "message": {
+      "role": "assistant",
+      "content": "Meu caro morador,  \nO protocolo abre às 8h30 — como o sol que rompe nas colinas, com leveza e esperança. 🌅"
+     },
+     "finish_reason": "stop"
+    }
+   ],
+   "usage": {
+    "prompt_tokens": 92,
+    "prompt_tokens_details": {
+     "cached_tokens": 57
+    },
+    "completion_tokens": 40,
+    "total_tokens": 132
+   }
+  }
+ }
+}

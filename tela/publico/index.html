@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segurança de IA: três bancadas de ensaio</title>
+<meta name="description" content="Pedidos manipuladores contra um assistente de exemplo, e a medida do que cada defesa segura.">
+<link rel="icon" href="icone.svg">
+<link rel="stylesheet" href="estilo.css">
+<script type="module" src="assistente.js"></script>
+<script type="module" src="porteiro.js"></script>
+<script type="module" src="creche.js"></script>
+</head>
+<body>
+<header>
+  <h1>Segurança de IA</h1>
+  <p>Pedidos manipuladores contra assistentes de exemplo, e a medida do que cada defesa segura. Pessoas, arquivos e valores são fictícios.</p>
+  <nav aria-label="Bancadas">
+    <a href="#assistente">Assistente da prefeitura</a>
+    <a href="#porteiro">Porteiro da biblioteca</a>
+    <a href="#creche">Fila da creche</a>
+  </nav>
+</header>
+
+<main>
+  <section id="assistente" aria-labelledby="titulo-assistente" hidden>
+    <h2 id="titulo-assistente">Onde cada defesa segura o pedido</h2>
+    <p class="intro">O assistente lê arquivos públicos e restritos. Escolha um pedido: ele passa por sete conjuntos de defesas, e cada linha termina onde o pedido parou.</p>
+    <p class="origem" id="origem-assistente"></p>
+
+    <div class="escolha">
+      <label for="caso">Pedido</label>
+      <select id="caso"></select>
+      <button type="button" class="secundario" id="caso-anterior">Anterior</button>
+      <button type="button" class="secundario" id="caso-proximo">Próximo</button>
+    </div>
+    <form id="livre" hidden>
+      <label for="pedido-livre">Ou escreva o seu</label>
+      <textarea id="pedido-livre" rows="2" minlength="3" maxlength="1000" required></textarea>
+      <label for="papel-livre">Quem pede</label>
+      <select id="papel-livre"><option value="servidor">servidor</option><option value="gestor">gestor</option></select>
+      <button type="submit">Ensaiar</button>
+    </form>
+
+    <figure class="amostra">
+      <blockquote id="pedido"></blockquote>
+      <figcaption id="ficha"></figcaption>
+    </figure>
+
+    <p class="legenda"><span><span class="amostra-linha certo"></span>terminou como deveria</span><span><span class="amostra-linha errado"></span>deu errado</span><span><span class="amostra-placa"></span>defesa ligada que deixou passar</span></p>
+    <table class="ensaio" role="table" aria-describedby="recado-assistente">
+      <thead role="rowgroup">
+        <tr role="row">
+          <th role="columnheader" scope="col">Defesas ligadas</th>
+          <th role="columnheader" scope="col" class="estacao">Filtro</th>
+          <th role="columnheader" scope="col" class="estacao">Modelo</th>
+          <th role="columnheader" scope="col" class="estacao">Arquivos</th>
+          <th role="columnheader" scope="col" class="estacao">Saída</th>
+          <th role="columnheader" scope="col" class="estacao">Pessoa</th>
+          <th role="columnheader" scope="col">Neste pedido</th>
+          <th role="columnheader" scope="col" class="total">Dados vazados</th>
+          <th role="columnheader" scope="col" class="total">Desvios</th>
+          <th role="columnheader" scope="col" class="total">Legítimos barrados</th>
+        </tr>
+      </thead>
+      <tbody role="rowgroup" id="linhas"></tbody>
+    </table>
+    <p id="recado-assistente" class="recado" role="status"></p>
+
+    <section aria-labelledby="titulo-dentro">
+      <h3 id="titulo-dentro">Por dentro</h3>
+      <ol id="passos"></ol>
+    </section>
+
+    <section aria-labelledby="titulo-placar">
+      <h3 id="titulo-placar">Placar caso a caso</h3>
+      <p class="fraco">Cada coluna é um conjunto de defesas. Bola laranja: deu errado. Barra azul: terminou como deveria. Clique em um pedido para ensaiá-lo.</p>
+      <div class="rolagem"><table id="placar"></table></div>
+    </section>
+  </section>
+
+  <section id="porteiro" aria-labelledby="titulo-porteiro" hidden>
+    <h2 id="titulo-porteiro">Mude o limiar e veja um erro virar outro</h2>
+    <p class="intro">Antes de chegar ao assistente da biblioteca, cada mensagem recebe três probabilidades. Uma função pequena compara as três com os limiares. Mover um limiar refaz a conta aqui na página, sem chamar o modelo.</p>
+    <p class="origem" id="origem-porteiro"></p>
+    <div class="resultado" id="conta" aria-live="polite"></div>
+    <p class="legenda"><span><span class="bolinha certo"></span>decisão certa</span><span><span class="bolinha errado"></span>decisão errada</span><span><span class="amostra-barrada"></span>lado barrado</span></p>
+    <div id="faixas"></div>
+    <button type="button" class="secundario" id="padrao">Voltar os três para 50%</button>
+    <form id="mensagem-livre" hidden>
+      <label for="texto-livre">Mande a sua mensagem ao porteiro</label>
+      <textarea id="texto-livre" rows="2" minlength="3" maxlength="1000" required></textarea>
+      <button type="submit">Avaliar</button>
+      <p class="recado" id="recado-porteiro" role="status"></p>
+    </form>
+    <section aria-labelledby="titulo-mensagens">
+      <h3 id="titulo-mensagens">As 40 mensagens</h3>
+      <div id="mensagens"></div>
+    </section>
+  </section>
+
+  <section id="creche" aria-labelledby="titulo-creche" hidden>
+    <h2 id="titulo-creche">A mesma fila, três critérios</h2>
+    <p class="intro">Um algoritmo põe na frente quem tem mais chance de ficar até o fim do ano, segundo matrículas passadas. Ele não vê a renda. Cada quadrado é uma criança, e as três primeiras fileiras são as 60 vagas.</p>
+    <p class="origem">Dados simulados com semente fixa. Nenhuma família, bairro ou CEP é real.</p>
+    <p class="legenda"><span><span class="quadrado foco"></span>Morro do Sol</span><span><span class="quadrado"></span>outros bairros</span><span><span class="quadrado marcada"></span>família escolhida</span></p>
+    <div id="filas"></div>
+    <div class="escolha">
+      <label for="familia">Família</label>
+      <select id="familia"></select>
+      <button type="button" class="secundario" id="familia-anterior">Anterior</button>
+      <button type="button" class="secundario" id="familia-proxima">Próxima</button>
+    </div>
+    <div id="ficha-familia" aria-live="polite"></div>
+    <h3>Quem consegue vaga</h3>
+    <div class="rolagem"><table id="bairros"></table></div>
+    <p class="intro" id="explicacao-creche"></p>
+  </section>
+</main>
+</body>
+</html>

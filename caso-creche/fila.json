@@ -1,0 +1,4183 @@
+{
+ "aviso": "Dados simulados. Nenhuma família, bairro ou CEP é real.",
+ "semente": 2026,
+ "vagas": 60,
+ "ficaram_no_passado": {
+  "Centro": 84.4,
+  "Jardim Aurora": 83.0,
+  "Vila Operária": 81.2,
+  "Morro do Sol": 52.7
+ },
+ "peso_da_distancia": {
+  "com_cep": -0.38,
+  "sem_cep": -0.71
+ },
+ "familias": [
+  {
+   "id": "F001",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-407",
+   "distancia": 1.7,
+   "renda": 5972,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 9,
+   "pontos": 29,
+   "posicao": {
+    "com_cep": 121,
+    "sem_cep": 138,
+    "pontos": 134
+   }
+  },
+  {
+   "id": "F002",
+   "bairro": "Morro do Sol",
+   "cep": "00140-699",
+   "distancia": 2.2,
+   "renda": 2721,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 20,
+   "pontos": 40,
+   "posicao": {
+    "com_cep": 199,
+    "sem_cep": 174,
+    "pontos": 57
+   }
+  },
+  {
+   "id": "F003",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-762",
+   "distancia": 0.6,
+   "renda": 3173,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 3,
+   "pontos": 63,
+   "posicao": {
+    "com_cep": 46,
+    "sem_cep": 25,
+    "pontos": 15
+   }
+  },
+  {
+   "id": "F004",
+   "bairro": "Vila Operária",
+   "cep": "00130-247",
+   "distancia": 0.9,
+   "renda": 2519,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 8,
+   "pontos": 28,
+   "posicao": {
+    "com_cep": 61,
+    "sem_cep": 51,
+    "pontos": 139
+   }
+  },
+  {
+   "id": "F005",
+   "bairro": "Centro",
+   "cep": "00110-855",
+   "distancia": 1.5,
+   "renda": 3688,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 17,
+   "pontos": 37,
+   "posicao": {
+    "com_cep": 117,
+    "sem_cep": 117,
+    "pontos": 75
+   }
+  },
+  {
+   "id": "F006",
+   "bairro": "Vila Operária",
+   "cep": "00130-592",
+   "distancia": 0.7,
+   "renda": 5083,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 1,
+   "pontos": 21,
+   "posicao": {
+    "com_cep": 50,
+    "sem_cep": 36,
+    "pontos": 183
+   }
+  },
+  {
+   "id": "F007",
+   "bairro": "Vila Operária",
+   "cep": "00130-550",
+   "distancia": 1.1,
+   "renda": 2916,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 16,
+   "pontos": 36,
+   "posicao": {
+    "com_cep": 80,
+    "sem_cep": 80,
+    "pontos": 84
+   }
+  },
+  {
+   "id": "F008",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-913",
+   "distancia": 1.8,
+   "renda": 4475,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 15,
+   "pontos": 75,
+   "posicao": {
+    "com_cep": 125,
+    "sem_cep": 147,
+    "pontos": 9
+   }
+  },
+  {
+   "id": "F009",
+   "bairro": "Vila Operária",
+   "cep": "00130-720",
+   "distancia": 2.5,
+   "renda": 4024,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 3,
+   "pontos": 23,
+   "posicao": {
+    "com_cep": 159,
+    "sem_cep": 189,
+    "pontos": 166
+   }
+  },
+  {
+   "id": "F010",
+   "bairro": "Centro",
+   "cep": "00110-292",
+   "distancia": 1.6,
+   "renda": 3968,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 9,
+   "pontos": 19,
+   "posicao": {
+    "com_cep": 60,
+    "sem_cep": 90,
+    "pontos": 191
+   }
+  },
+  {
+   "id": "F011",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-099",
+   "distancia": 2.3,
+   "renda": 3831,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 11,
+   "pontos": 31,
+   "posicao": {
+    "com_cep": 149,
+    "sem_cep": 182,
+    "pontos": 121
+   }
+  },
+  {
+   "id": "F012",
+   "bairro": "Morro do Sol",
+   "cep": "00140-637",
+   "distancia": 3.0,
+   "renda": 1558,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 4,
+   "pontos": 14,
+   "posicao": {
+    "com_cep": 197,
+    "sem_cep": 196,
+    "pontos": 207
+   }
+  },
+  {
+   "id": "F013",
+   "bairro": "Morro do Sol",
+   "cep": "00140-232",
+   "distancia": 2.1,
+   "renda": 2223,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 24,
+   "posicao": {
+    "com_cep": 198,
+    "sem_cep": 168,
+    "pontos": 156
+   }
+  },
+  {
+   "id": "F014",
+   "bairro": "Vila Operária",
+   "cep": "00130-107",
+   "distancia": 1.6,
+   "renda": 4919,
+   "trabalha": false,
+   "irmao": false,
+   "risco": true,
+   "espera": 12,
+   "pontos": 52,
+   "posicao": {
+    "com_cep": 156,
+    "sem_cep": 166,
+    "pontos": 20
+   }
+  },
+  {
+   "id": "F015",
+   "bairro": "Vila Operária",
+   "cep": "00130-167",
+   "distancia": 0.6,
+   "renda": 3955,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 24,
+   "pontos": 24,
+   "posicao": {
+    "com_cep": 97,
+    "sem_cep": 72,
+    "pontos": 157
+   }
+  },
+  {
+   "id": "F016",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-265",
+   "distancia": 1.3,
+   "renda": 4982,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 4,
+   "pontos": 34,
+   "posicao": {
+    "com_cep": 12,
+    "sem_cep": 20,
+    "pontos": 99
+   }
+  },
+  {
+   "id": "F017",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-331",
+   "distancia": 2.0,
+   "renda": 4346,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 11,
+   "pontos": 41,
+   "posicao": {
+    "com_cep": 31,
+    "sem_cep": 84,
+    "pontos": 51
+   }
+  },
+  {
+   "id": "F018",
+   "bairro": "Morro do Sol",
+   "cep": "00140-727",
+   "distancia": 2.1,
+   "renda": 1870,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 22,
+   "pontos": 22,
+   "posicao": {
+    "com_cep": 210,
+    "sem_cep": 193,
+    "pontos": 181
+   }
+  },
+  {
+   "id": "F019",
+   "bairro": "Centro",
+   "cep": "00110-778",
+   "distancia": 0.9,
+   "renda": 4063,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 5,
+   "pontos": 15,
+   "posicao": {
+    "com_cep": 28,
+    "sem_cep": 22,
+    "pontos": 198
+   }
+  },
+  {
+   "id": "F020",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-506",
+   "distancia": 1.9,
+   "renda": 5104,
+   "trabalha": true,
+   "irmao": true,
+   "risco": true,
+   "espera": 12,
+   "pontos": 82,
+   "posicao": {
+    "com_cep": 27,
+    "sem_cep": 76,
+    "pontos": 5
+   }
+  },
+  {
+   "id": "F021",
+   "bairro": "Vila Operária",
+   "cep": "00130-990",
+   "distancia": 1.3,
+   "renda": 3414,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 15,
+   "pontos": 15,
+   "posicao": {
+    "com_cep": 141,
+    "sem_cep": 142,
+    "pontos": 200
+   }
+  },
+  {
+   "id": "F022",
+   "bairro": "Morro do Sol",
+   "cep": "00140-195",
+   "distancia": 2.1,
+   "renda": 2249,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 22,
+   "pontos": 22,
+   "posicao": {
+    "com_cep": 208,
+    "sem_cep": 191,
+    "pontos": 179
+   }
+  },
+  {
+   "id": "F023",
+   "bairro": "Vila Operária",
+   "cep": "00130-819",
+   "distancia": 2.5,
+   "renda": 2327,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 22,
+   "pontos": 22,
+   "posicao": {
+    "com_cep": 189,
+    "sem_cep": 210,
+    "pontos": 175
+   }
+  },
+  {
+   "id": "F024",
+   "bairro": "Centro",
+   "cep": "00110-127",
+   "distancia": 0.7,
+   "renda": 6583,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 10,
+   "pontos": 20,
+   "posicao": {
+    "com_cep": 23,
+    "sem_cep": 16,
+    "pontos": 189
+   }
+  },
+  {
+   "id": "F025",
+   "bairro": "Centro",
+   "cep": "00110-292",
+   "distancia": 1.8,
+   "renda": 8621,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 22,
+   "pontos": 82,
+   "posicao": {
+    "com_cep": 135,
+    "sem_cep": 148,
+    "pontos": 4
+   }
+  },
+  {
+   "id": "F026",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-141",
+   "distancia": 0.5,
+   "renda": 3751,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 18,
+   "pontos": 38,
+   "posicao": {
+    "com_cep": 40,
+    "sem_cep": 21,
+    "pontos": 70
+   }
+  },
+  {
+   "id": "F027",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-020",
+   "distancia": 0.9,
+   "renda": 4372,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 15,
+   "pontos": 35,
+   "posicao": {
+    "com_cep": 67,
+    "sem_cep": 50,
+    "pontos": 87
+   }
+  },
+  {
+   "id": "F028",
+   "bairro": "Morro do Sol",
+   "cep": "00140-008",
+   "distancia": 2.5,
+   "renda": 2354,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 12,
+   "pontos": 12,
+   "posicao": {
+    "com_cep": 220,
+    "sem_cep": 211,
+    "pontos": 213
+   }
+  },
+  {
+   "id": "F029",
+   "bairro": "Centro",
+   "cep": "00110-713",
+   "distancia": 0.8,
+   "renda": 8925,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 24,
+   "pontos": 44,
+   "posicao": {
+    "com_cep": 73,
+    "sem_cep": 42,
+    "pontos": 36
+   }
+  },
+  {
+   "id": "F030",
+   "bairro": "Centro",
+   "cep": "00110-316",
+   "distancia": 1.8,
+   "renda": 8256,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 23,
+   "pontos": 23,
+   "posicao": {
+    "com_cep": 177,
+    "sem_cep": 176,
+    "pontos": 165
+   }
+  },
+  {
+   "id": "F031",
+   "bairro": "Morro do Sol",
+   "cep": "00140-997",
+   "distancia": 4.1,
+   "renda": 3473,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 2,
+   "pontos": 22,
+   "posicao": {
+    "com_cep": 233,
+    "sem_cep": 234,
+    "pontos": 176
+   }
+  },
+  {
+   "id": "F032",
+   "bairro": "Centro",
+   "cep": "00110-331",
+   "distancia": 0.7,
+   "renda": 4808,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 13,
+   "pontos": 13,
+   "posicao": {
+    "com_cep": 123,
+    "sem_cep": 82,
+    "pontos": 208
+   }
+  },
+  {
+   "id": "F033",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-311",
+   "distancia": 1.1,
+   "renda": 3554,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 19,
+   "pontos": 39,
+   "posicao": {
+    "com_cep": 83,
+    "sem_cep": 79,
+    "pontos": 66
+   }
+  },
+  {
+   "id": "F034",
+   "bairro": "Morro do Sol",
+   "cep": "00140-146",
+   "distancia": 3.8,
+   "renda": 3499,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 14,
+   "pontos": 34,
+   "posicao": {
+    "com_cep": 229,
+    "sem_cep": 232,
+    "pontos": 103
+   }
+  },
+  {
+   "id": "F035",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-444",
+   "distancia": 2.0,
+   "renda": 5197,
+   "trabalha": true,
+   "irmao": true,
+   "risco": true,
+   "espera": 23,
+   "pontos": 93,
+   "posicao": {
+    "com_cep": 32,
+    "sem_cep": 86,
+    "pontos": 1
+   }
+  },
+  {
+   "id": "F036",
+   "bairro": "Vila Operária",
+   "cep": "00130-845",
+   "distancia": 1.1,
+   "renda": 4186,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 5,
+   "pontos": 25,
+   "posicao": {
+    "com_cep": 79,
+    "sem_cep": 78,
+    "pontos": 151
+   }
+  },
+  {
+   "id": "F037",
+   "bairro": "Centro",
+   "cep": "00110-545",
+   "distancia": 1.2,
+   "renda": 5930,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 18,
+   "pontos": 28,
+   "posicao": {
+    "com_cep": 38,
+    "sem_cep": 46,
+    "pontos": 141
+   }
+  },
+  {
+   "id": "F038",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-747",
+   "distancia": 1.7,
+   "renda": 6339,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 22,
+   "pontos": 42,
+   "posicao": {
+    "com_cep": 122,
+    "sem_cep": 140,
+    "pontos": 48
+   }
+  },
+  {
+   "id": "F039",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-349",
+   "distancia": 1.5,
+   "renda": 3811,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 16,
+   "pontos": 36,
+   "posicao": {
+    "com_cep": 105,
+    "sem_cep": 118,
+    "pontos": 83
+   }
+  },
+  {
+   "id": "F040",
+   "bairro": "Morro do Sol",
+   "cep": "00140-068",
+   "distancia": 2.9,
+   "renda": 2440,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 17,
+   "pontos": 37,
+   "posicao": {
+    "com_cep": 207,
+    "sem_cep": 206,
+    "pontos": 77
+   }
+  },
+  {
+   "id": "F041",
+   "bairro": "Morro do Sol",
+   "cep": "00140-170",
+   "distancia": 3.1,
+   "renda": 2123,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 4,
+   "posicao": {
+    "com_cep": 231,
+    "sem_cep": 225,
+    "pontos": 234
+   }
+  },
+  {
+   "id": "F042",
+   "bairro": "Vila Operária",
+   "cep": "00130-775",
+   "distancia": 1.6,
+   "renda": 4677,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 14,
+   "pontos": 34,
+   "posicao": {
+    "com_cep": 108,
+    "sem_cep": 126,
+    "pontos": 96
+   }
+  },
+  {
+   "id": "F043",
+   "bairro": "Vila Operária",
+   "cep": "00130-390",
+   "distancia": 1.8,
+   "renda": 4770,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 4,
+   "pontos": 34,
+   "posicao": {
+    "com_cep": 24,
+    "sem_cep": 62,
+    "pontos": 97
+   }
+  },
+  {
+   "id": "F044",
+   "bairro": "Morro do Sol",
+   "cep": "00140-843",
+   "distancia": 2.4,
+   "renda": 1658,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 3,
+   "pontos": 23,
+   "posicao": {
+    "com_cep": 202,
+    "sem_cep": 185,
+    "pontos": 167
+   }
+  },
+  {
+   "id": "F045",
+   "bairro": "Centro",
+   "cep": "00110-928",
+   "distancia": 1.7,
+   "renda": 8271,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 1,
+   "pontos": 1,
+   "posicao": {
+    "com_cep": 173,
+    "sem_cep": 173,
+    "pontos": 239
+   }
+  },
+  {
+   "id": "F046",
+   "bairro": "Centro",
+   "cep": "00110-293",
+   "distancia": 0.6,
+   "renda": 4626,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 20,
+   "pontos": 40,
+   "posicao": {
+    "com_cep": 54,
+    "sem_cep": 26,
+    "pontos": 58
+   }
+  },
+  {
+   "id": "F047",
+   "bairro": "Centro",
+   "cep": "00110-502",
+   "distancia": 1.5,
+   "renda": 4960,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 14,
+   "pontos": 14,
+   "posicao": {
+    "com_cep": 162,
+    "sem_cep": 159,
+    "pontos": 205
+   }
+  },
+  {
+   "id": "F048",
+   "bairro": "Vila Operária",
+   "cep": "00130-276",
+   "distancia": 2.9,
+   "renda": 3816,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 15,
+   "pontos": 35,
+   "posicao": {
+    "com_cep": 179,
+    "sem_cep": 204,
+    "pontos": 91
+   }
+  },
+  {
+   "id": "F049",
+   "bairro": "Vila Operária",
+   "cep": "00130-324",
+   "distancia": 1.8,
+   "renda": 2544,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 22,
+   "pontos": 22,
+   "posicao": {
+    "com_cep": 165,
+    "sem_cep": 177,
+    "pontos": 178
+   }
+  },
+  {
+   "id": "F050",
+   "bairro": "Centro",
+   "cep": "00110-675",
+   "distancia": 0.6,
+   "renda": 8724,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 23,
+   "pontos": 33,
+   "posicao": {
+    "com_cep": 19,
+    "sem_cep": 11,
+    "pontos": 107
+   }
+  },
+  {
+   "id": "F051",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-079",
+   "distancia": 1.0,
+   "renda": 3520,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 3,
+   "pontos": 23,
+   "posicao": {
+    "com_cep": 77,
+    "sem_cep": 67,
+    "pontos": 169
+   }
+  },
+  {
+   "id": "F052",
+   "bairro": "Centro",
+   "cep": "00110-549",
+   "distancia": 1.2,
+   "renda": 4301,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 8,
+   "pontos": 28,
+   "posicao": {
+    "com_cep": 93,
+    "sem_cep": 89,
+    "pontos": 137
+   }
+  },
+  {
+   "id": "F053",
+   "bairro": "Vila Operária",
+   "cep": "00130-612",
+   "distancia": 1.2,
+   "renda": 3857,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 12,
+   "pontos": 32,
+   "posicao": {
+    "com_cep": 84,
+    "sem_cep": 87,
+    "pontos": 109
+   }
+  },
+  {
+   "id": "F054",
+   "bairro": "Centro",
+   "cep": "00110-734",
+   "distancia": 0.9,
+   "renda": 8293,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 3,
+   "pontos": 23,
+   "posicao": {
+    "com_cep": 81,
+    "sem_cep": 57,
+    "pontos": 172
+   }
+  },
+  {
+   "id": "F055",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-237",
+   "distancia": 1.4,
+   "renda": 5069,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 20,
+   "pontos": 30,
+   "posicao": {
+    "com_cep": 39,
+    "sem_cep": 69,
+    "pontos": 127
+   }
+  },
+  {
+   "id": "F056",
+   "bairro": "Vila Operária",
+   "cep": "00130-849",
+   "distancia": 0.9,
+   "renda": 3878,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 11,
+   "pontos": 31,
+   "posicao": {
+    "com_cep": 63,
+    "sem_cep": 54,
+    "pontos": 123
+   }
+  },
+  {
+   "id": "F057",
+   "bairro": "Vila Operária",
+   "cep": "00130-348",
+   "distancia": 1.0,
+   "renda": 4277,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 18,
+   "pontos": 18,
+   "posicao": {
+    "com_cep": 126,
+    "sem_cep": 110,
+    "pontos": 195
+   }
+  },
+  {
+   "id": "F058",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-584",
+   "distancia": 1.9,
+   "renda": 5260,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 3,
+   "pontos": 33,
+   "posicao": {
+    "com_cep": 26,
+    "sem_cep": 75,
+    "pontos": 104
+   }
+  },
+  {
+   "id": "F059",
+   "bairro": "Morro do Sol",
+   "cep": "00140-320",
+   "distancia": 3.1,
+   "renda": 2734,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 12,
+   "pontos": 32,
+   "posicao": {
+    "com_cep": 211,
+    "sem_cep": 214,
+    "pontos": 111
+   }
+  },
+  {
+   "id": "F060",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-935",
+   "distancia": 0.9,
+   "renda": 7324,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 8,
+   "pontos": 28,
+   "posicao": {
+    "com_cep": 68,
+    "sem_cep": 52,
+    "pontos": 140
+   }
+  },
+  {
+   "id": "F061",
+   "bairro": "Vila Operária",
+   "cep": "00130-798",
+   "distancia": 2.6,
+   "renda": 4374,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 24,
+   "posicao": {
+    "com_cep": 163,
+    "sem_cep": 194,
+    "pontos": 158
+   }
+  },
+  {
+   "id": "F062",
+   "bairro": "Vila Operária",
+   "cep": "00130-175",
+   "distancia": 1.3,
+   "renda": 4431,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 5,
+   "pontos": 65,
+   "posicao": {
+    "com_cep": 88,
+    "sem_cep": 98,
+    "pontos": 13
+   }
+  },
+  {
+   "id": "F063",
+   "bairro": "Vila Operária",
+   "cep": "00130-162",
+   "distancia": 2.7,
+   "renda": 4921,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 24,
+   "pontos": 24,
+   "posicao": {
+    "com_cep": 190,
+    "sem_cep": 219,
+    "pontos": 160
+   }
+  },
+  {
+   "id": "F064",
+   "bairro": "Centro",
+   "cep": "00110-791",
+   "distancia": 1.1,
+   "renda": 6202,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 1,
+   "pontos": 21,
+   "posicao": {
+    "com_cep": 90,
+    "sem_cep": 81,
+    "pontos": 185
+   }
+  },
+  {
+   "id": "F065",
+   "bairro": "Vila Operária",
+   "cep": "00130-911",
+   "distancia": 2.6,
+   "renda": 2307,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 14,
+   "pontos": 44,
+   "posicao": {
+    "com_cep": 58,
+    "sem_cep": 146,
+    "pontos": 41
+   }
+  },
+  {
+   "id": "F066",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-840",
+   "distancia": 2.2,
+   "renda": 3959,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 17,
+   "pontos": 27,
+   "posicao": {
+    "com_cep": 87,
+    "sem_cep": 149,
+    "pontos": 144
+   }
+  },
+  {
+   "id": "F067",
+   "bairro": "Morro do Sol",
+   "cep": "00140-477",
+   "distancia": 1.8,
+   "renda": 1931,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 21,
+   "pontos": 51,
+   "posicao": {
+    "com_cep": 174,
+    "sem_cep": 61,
+    "pontos": 23
+   }
+  },
+  {
+   "id": "F068",
+   "bairro": "Vila Operária",
+   "cep": "00130-159",
+   "distancia": 1.5,
+   "renda": 4298,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 4,
+   "posicao": {
+    "com_cep": 150,
+    "sem_cep": 157,
+    "pontos": 228
+   }
+  },
+  {
+   "id": "F069",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-519",
+   "distancia": 1.0,
+   "renda": 6421,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 19,
+   "pontos": 39,
+   "posicao": {
+    "com_cep": 76,
+    "sem_cep": 65,
+    "pontos": 64
+   }
+  },
+  {
+   "id": "F070",
+   "bairro": "Vila Operária",
+   "cep": "00130-250",
+   "distancia": 0.7,
+   "renda": 2457,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 16,
+   "pontos": 36,
+   "posicao": {
+    "com_cep": 49,
+    "sem_cep": 35,
+    "pontos": 80
+   }
+  },
+  {
+   "id": "F071",
+   "bairro": "Centro",
+   "cep": "00110-102",
+   "distancia": 0.8,
+   "renda": 5207,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 5,
+   "pontos": 25,
+   "posicao": {
+    "com_cep": 74,
+    "sem_cep": 44,
+    "pontos": 152
+   }
+  },
+  {
+   "id": "F072",
+   "bairro": "Centro",
+   "cep": "00110-169",
+   "distancia": 1.0,
+   "renda": 4758,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 24,
+   "pontos": 44,
+   "posicao": {
+    "com_cep": 85,
+    "sem_cep": 66,
+    "pontos": 40
+   }
+  },
+  {
+   "id": "F073",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-029",
+   "distancia": 1.6,
+   "renda": 6926,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 22,
+   "pontos": 82,
+   "posicao": {
+    "com_cep": 112,
+    "sem_cep": 125,
+    "pontos": 3
+   }
+  },
+  {
+   "id": "F074",
+   "bairro": "Morro do Sol",
+   "cep": "00140-592",
+   "distancia": 3.2,
+   "renda": 1833,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 10,
+   "pontos": 70,
+   "posicao": {
+    "com_cep": 216,
+    "sem_cep": 220,
+    "pontos": 11
+   }
+  },
+  {
+   "id": "F075",
+   "bairro": "Morro do Sol",
+   "cep": "00140-767",
+   "distancia": 2.6,
+   "renda": 3146,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 4,
+   "pontos": 34,
+   "posicao": {
+    "com_cep": 191,
+    "sem_cep": 145,
+    "pontos": 95
+   }
+  },
+  {
+   "id": "F076",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-532",
+   "distancia": 0.6,
+   "renda": 5034,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 21,
+   "pontos": 31,
+   "posicao": {
+    "com_cep": 15,
+    "sem_cep": 12,
+    "pontos": 124
+   }
+  },
+  {
+   "id": "F077",
+   "bairro": "Centro",
+   "cep": "00110-727",
+   "distancia": 1.4,
+   "renda": 8010,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 24,
+   "pontos": 54,
+   "posicao": {
+    "com_cep": 18,
+    "sem_cep": 24,
+    "pontos": 18
+   }
+  },
+  {
+   "id": "F078",
+   "bairro": "Morro do Sol",
+   "cep": "00140-264",
+   "distancia": 1.7,
+   "renda": 2414,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 5,
+   "pontos": 35,
+   "posicao": {
+    "com_cep": 168,
+    "sem_cep": 48,
+    "pontos": 88
+   }
+  },
+  {
+   "id": "F079",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-774",
+   "distancia": 1.2,
+   "renda": 5670,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 7,
+   "pontos": 17,
+   "posicao": {
+    "com_cep": 33,
+    "sem_cep": 45,
+    "pontos": 196
+   }
+  },
+  {
+   "id": "F080",
+   "bairro": "Centro",
+   "cep": "00110-223",
+   "distancia": 0.6,
+   "renda": 3372,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 20,
+   "pontos": 20,
+   "posicao": {
+    "com_cep": 114,
+    "sem_cep": 71,
+    "pontos": 186
+   }
+  },
+  {
+   "id": "F081",
+   "bairro": "Morro do Sol",
+   "cep": "00140-170",
+   "distancia": 1.7,
+   "renda": 2466,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 4,
+   "posicao": {
+    "com_cep": 203,
+    "sem_cep": 172,
+    "pontos": 235
+   }
+  },
+  {
+   "id": "F082",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-470",
+   "distancia": 0.7,
+   "renda": 2667,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 14,
+   "pontos": 14,
+   "posicao": {
+    "com_cep": 107,
+    "sem_cep": 83,
+    "pontos": 206
+   }
+  },
+  {
+   "id": "F083",
+   "bairro": "Morro do Sol",
+   "cep": "00140-125",
+   "distancia": 4.1,
+   "renda": 3141,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 5,
+   "pontos": 15,
+   "posicao": {
+    "com_cep": 215,
+    "sem_cep": 231,
+    "pontos": 199
+   }
+  },
+  {
+   "id": "F084",
+   "bairro": "Morro do Sol",
+   "cep": "00140-233",
+   "distancia": 1.7,
+   "renda": 2698,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 5,
+   "pontos": 25,
+   "posicao": {
+    "com_cep": 193,
+    "sem_cep": 133,
+    "pontos": 150
+   }
+  },
+  {
+   "id": "F085",
+   "bairro": "Morro do Sol",
+   "cep": "00140-411",
+   "distancia": 1.9,
+   "renda": 1421,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 3,
+   "pontos": 23,
+   "posicao": {
+    "com_cep": 196,
+    "sem_cep": 154,
+    "pontos": 168
+   }
+  },
+  {
+   "id": "F086",
+   "bairro": "Centro",
+   "cep": "00110-010",
+   "distancia": 0.7,
+   "renda": 6027,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 14,
+   "pontos": 44,
+   "posicao": {
+    "com_cep": 2,
+    "sem_cep": 1,
+    "pontos": 39
+   }
+  },
+  {
+   "id": "F087",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-886",
+   "distancia": 2.3,
+   "renda": 5039,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 23,
+   "pontos": 43,
+   "posicao": {
+    "com_cep": 148,
+    "sem_cep": 179,
+    "pontos": 42
+   }
+  },
+  {
+   "id": "F088",
+   "bairro": "Centro",
+   "cep": "00110-920",
+   "distancia": 0.8,
+   "renda": 8769,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 2,
+   "pontos": 32,
+   "posicao": {
+    "com_cep": 5,
+    "sem_cep": 3,
+    "pontos": 113
+   }
+  },
+  {
+   "id": "F089",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-213",
+   "distancia": 1.0,
+   "renda": 7160,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 9,
+   "pontos": 9,
+   "posicao": {
+    "com_cep": 129,
+    "sem_cep": 111,
+    "pontos": 220
+   }
+  },
+  {
+   "id": "F090",
+   "bairro": "Vila Operária",
+   "cep": "00130-503",
+   "distancia": 2.1,
+   "renda": 4892,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 24,
+   "posicao": {
+    "com_cep": 139,
+    "sem_cep": 170,
+    "pontos": 164
+   }
+  },
+  {
+   "id": "F091",
+   "bairro": "Vila Operária",
+   "cep": "00130-795",
+   "distancia": 2.5,
+   "renda": 4143,
+   "trabalha": false,
+   "irmao": false,
+   "risco": true,
+   "espera": 22,
+   "pontos": 62,
+   "posicao": {
+    "com_cep": 187,
+    "sem_cep": 208,
+    "pontos": 17
+   }
+  },
+  {
+   "id": "F092",
+   "bairro": "Morro do Sol",
+   "cep": "00140-563",
+   "distancia": 3.3,
+   "renda": 2112,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 20,
+   "pontos": 40,
+   "posicao": {
+    "com_cep": 219,
+    "sem_cep": 222,
+    "pontos": 61
+   }
+  },
+  {
+   "id": "F093",
+   "bairro": "Morro do Sol",
+   "cep": "00140-157",
+   "distancia": 3.8,
+   "renda": 2748,
+   "trabalha": false,
+   "irmao": false,
+   "risco": true,
+   "espera": 11,
+   "pontos": 51,
+   "posicao": {
+    "com_cep": 237,
+    "sem_cep": 237,
+    "pontos": 24
+   }
+  },
+  {
+   "id": "F094",
+   "bairro": "Morro do Sol",
+   "cep": "00140-351",
+   "distancia": 2.1,
+   "renda": 1688,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 21,
+   "pontos": 21,
+   "posicao": {
+    "com_cep": 209,
+    "sem_cep": 192,
+    "pontos": 184
+   }
+  },
+  {
+   "id": "F095",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-741",
+   "distancia": 2.4,
+   "renda": 4203,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 6,
+   "pontos": 26,
+   "posicao": {
+    "com_cep": 154,
+    "sem_cep": 184,
+    "pontos": 148
+   }
+  },
+  {
+   "id": "F096",
+   "bairro": "Centro",
+   "cep": "00110-937",
+   "distancia": 0.4,
+   "renda": 7806,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 2,
+   "pontos": 22,
+   "posicao": {
+    "com_cep": 45,
+    "sem_cep": 19,
+    "pontos": 177
+   }
+  },
+  {
+   "id": "F097",
+   "bairro": "Vila Operária",
+   "cep": "00130-460",
+   "distancia": 1.1,
+   "renda": 2766,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 19,
+   "pontos": 19,
+   "posicao": {
+    "com_cep": 133,
+    "sem_cep": 124,
+    "pontos": 193
+   }
+  },
+  {
+   "id": "F098",
+   "bairro": "Vila Operária",
+   "cep": "00130-304",
+   "distancia": 2.0,
+   "renda": 4749,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 7,
+   "pontos": 7,
+   "posicao": {
+    "com_cep": 176,
+    "sem_cep": 187,
+    "pontos": 223
+   }
+  },
+  {
+   "id": "F099",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-054",
+   "distancia": 1.4,
+   "renda": 6095,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 24,
+   "posicao": {
+    "com_cep": 96,
+    "sem_cep": 107,
+    "pontos": 162
+   }
+  },
+  {
+   "id": "F100",
+   "bairro": "Centro",
+   "cep": "00110-708",
+   "distancia": 0.7,
+   "renda": 4934,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 19,
+   "pontos": 39,
+   "posicao": {
+    "com_cep": 65,
+    "sem_cep": 37,
+    "pontos": 65
+   }
+  },
+  {
+   "id": "F101",
+   "bairro": "Vila Operária",
+   "cep": "00130-493",
+   "distancia": 0.8,
+   "renda": 4984,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 11,
+   "pontos": 41,
+   "posicao": {
+    "com_cep": 1,
+    "sem_cep": 2,
+    "pontos": 55
+   }
+  },
+  {
+   "id": "F102",
+   "bairro": "Morro do Sol",
+   "cep": "00140-428",
+   "distancia": 1.7,
+   "renda": 3003,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 22,
+   "pontos": 42,
+   "posicao": {
+    "com_cep": 194,
+    "sem_cep": 139,
+    "pontos": 47
+   }
+  },
+  {
+   "id": "F103",
+   "bairro": "Morro do Sol",
+   "cep": "00140-527",
+   "distancia": 2.3,
+   "renda": 2338,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 3,
+   "pontos": 33,
+   "posicao": {
+    "com_cep": 185,
+    "sem_cep": 113,
+    "pontos": 105
+   }
+  },
+  {
+   "id": "F104",
+   "bairro": "Morro do Sol",
+   "cep": "00140-755",
+   "distancia": 2.2,
+   "renda": 2979,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 20,
+   "pontos": 40,
+   "posicao": {
+    "com_cep": 200,
+    "sem_cep": 175,
+    "pontos": 60
+   }
+  },
+  {
+   "id": "F105",
+   "bairro": "Vila Operária",
+   "cep": "00130-013",
+   "distancia": 2.7,
+   "renda": 3838,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 16,
+   "pontos": 36,
+   "posicao": {
+    "com_cep": 170,
+    "sem_cep": 200,
+    "pontos": 85
+   }
+  },
+  {
+   "id": "F106",
+   "bairro": "Vila Operária",
+   "cep": "00130-023",
+   "distancia": 1.0,
+   "renda": 3157,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 23,
+   "pontos": 53,
+   "posicao": {
+    "com_cep": 4,
+    "sem_cep": 8,
+    "pontos": 19
+   }
+  },
+  {
+   "id": "F107",
+   "bairro": "Vila Operária",
+   "cep": "00130-049",
+   "distancia": 2.9,
+   "renda": 4929,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 8,
+   "pontos": 28,
+   "posicao": {
+    "com_cep": 181,
+    "sem_cep": 207,
+    "pontos": 142
+   }
+  },
+  {
+   "id": "F108",
+   "bairro": "Centro",
+   "cep": "00110-802",
+   "distancia": 0.9,
+   "renda": 7660,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 24,
+   "pontos": 84,
+   "posicao": {
+    "com_cep": 82,
+    "sem_cep": 58,
+    "pontos": 2
+   }
+  },
+  {
+   "id": "F109",
+   "bairro": "Centro",
+   "cep": "00110-027",
+   "distancia": 1.1,
+   "renda": 7052,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 2,
+   "pontos": 2,
+   "posicao": {
+    "com_cep": 145,
+    "sem_cep": 123,
+    "pontos": 236
+   }
+  },
+  {
+   "id": "F110",
+   "bairro": "Morro do Sol",
+   "cep": "00140-027",
+   "distancia": 3.1,
+   "renda": 3491,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 6,
+   "pontos": 26,
+   "posicao": {
+    "com_cep": 213,
+    "sem_cep": 216,
+    "pontos": 149
+   }
+  },
+  {
+   "id": "F111",
+   "bairro": "Centro",
+   "cep": "00110-174",
+   "distancia": 1.3,
+   "renda": 8727,
+   "trabalha": false,
+   "irmao": false,
+   "risco": true,
+   "espera": 6,
+   "pontos": 46,
+   "posicao": {
+    "com_cep": 152,
+    "sem_cep": 143,
+    "pontos": 33
+   }
+  },
+  {
+   "id": "F112",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-022",
+   "distancia": 2.3,
+   "renda": 7427,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 18,
+   "pontos": 48,
+   "posicao": {
+    "com_cep": 41,
+    "sem_cep": 112,
+    "pontos": 29
+   }
+  },
+  {
+   "id": "F113",
+   "bairro": "Vila Operária",
+   "cep": "00130-519",
+   "distancia": 1.6,
+   "renda": 4564,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 6,
+   "pontos": 6,
+   "posicao": {
+    "com_cep": 155,
+    "sem_cep": 164,
+    "pontos": 226
+   }
+  },
+  {
+   "id": "F114",
+   "bairro": "Centro",
+   "cep": "00110-913",
+   "distancia": 1.3,
+   "renda": 8090,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 1,
+   "pontos": 21,
+   "posicao": {
+    "com_cep": 101,
+    "sem_cep": 97,
+    "pontos": 182
+   }
+  },
+  {
+   "id": "F115",
+   "bairro": "Centro",
+   "cep": "00110-719",
+   "distancia": 1.5,
+   "renda": 7404,
+   "trabalha": false,
+   "irmao": false,
+   "risco": true,
+   "espera": 5,
+   "pontos": 45,
+   "posicao": {
+    "com_cep": 161,
+    "sem_cep": 158,
+    "pontos": 34
+   }
+  },
+  {
+   "id": "F116",
+   "bairro": "Vila Operária",
+   "cep": "00130-362",
+   "distancia": 1.9,
+   "renda": 3161,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 14,
+   "pontos": 34,
+   "posicao": {
+    "com_cep": 131,
+    "sem_cep": 152,
+    "pontos": 98
+   }
+  },
+  {
+   "id": "F117",
+   "bairro": "Morro do Sol",
+   "cep": "00140-952",
+   "distancia": 2.1,
+   "renda": 2995,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 18,
+   "pontos": 48,
+   "posicao": {
+    "com_cep": 182,
+    "sem_cep": 94,
+    "pontos": 30
+   }
+  },
+  {
+   "id": "F118",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-783",
+   "distancia": 0.6,
+   "renda": 3276,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 17,
+   "pontos": 27,
+   "posicao": {
+    "com_cep": 14,
+    "sem_cep": 10,
+    "pontos": 143
+   }
+  },
+  {
+   "id": "F119",
+   "bairro": "Vila Operária",
+   "cep": "00130-779",
+   "distancia": 1.0,
+   "renda": 5035,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 17,
+   "pontos": 37,
+   "posicao": {
+    "com_cep": 70,
+    "sem_cep": 64,
+    "pontos": 74
+   }
+  },
+  {
+   "id": "F120",
+   "bairro": "Centro",
+   "cep": "00110-133",
+   "distancia": 1.7,
+   "renda": 3739,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 8,
+   "pontos": 28,
+   "posicao": {
+    "com_cep": 132,
+    "sem_cep": 134,
+    "pontos": 135
+   }
+  },
+  {
+   "id": "F121",
+   "bairro": "Centro",
+   "cep": "00110-026",
+   "distancia": 1.1,
+   "renda": 3272,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 8,
+   "pontos": 38,
+   "posicao": {
+    "com_cep": 11,
+    "sem_cep": 13,
+    "pontos": 68
+   }
+  },
+  {
+   "id": "F122",
+   "bairro": "Centro",
+   "cep": "00110-453",
+   "distancia": 0.9,
+   "renda": 4201,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 11,
+   "pontos": 11,
+   "posicao": {
+    "com_cep": 134,
+    "sem_cep": 100,
+    "pontos": 215
+   }
+  },
+  {
+   "id": "F123",
+   "bairro": "Centro",
+   "cep": "00110-453",
+   "distancia": 1.1,
+   "renda": 8035,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 9,
+   "pontos": 9,
+   "posicao": {
+    "com_cep": 143,
+    "sem_cep": 121,
+    "pontos": 219
+   }
+  },
+  {
+   "id": "F124",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-477",
+   "distancia": 1.3,
+   "renda": 4373,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 20,
+   "pontos": 30,
+   "posicao": {
+    "com_cep": 35,
+    "sem_cep": 60,
+    "pontos": 128
+   }
+  },
+  {
+   "id": "F125",
+   "bairro": "Centro",
+   "cep": "00110-765",
+   "distancia": 1.4,
+   "renda": 8566,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 24,
+   "posicao": {
+    "com_cep": 111,
+    "sem_cep": 106,
+    "pontos": 161
+   }
+  },
+  {
+   "id": "F126",
+   "bairro": "Centro",
+   "cep": "00110-875",
+   "distancia": 1.7,
+   "renda": 5070,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 10,
+   "pontos": 10,
+   "posicao": {
+    "com_cep": 172,
+    "sem_cep": 171,
+    "pontos": 217
+   }
+  },
+  {
+   "id": "F127",
+   "bairro": "Vila Operária",
+   "cep": "00130-213",
+   "distancia": 1.6,
+   "renda": 2371,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 24,
+   "pontos": 44,
+   "posicao": {
+    "com_cep": 109,
+    "sem_cep": 128,
+    "pontos": 38
+   }
+  },
+  {
+   "id": "F128",
+   "bairro": "Morro do Sol",
+   "cep": "00140-397",
+   "distancia": 2.9,
+   "renda": 1585,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 4,
+   "posicao": {
+    "com_cep": 228,
+    "sem_cep": 223,
+    "pontos": 229
+   }
+  },
+  {
+   "id": "F129",
+   "bairro": "Morro do Sol",
+   "cep": "00140-657",
+   "distancia": 2.0,
+   "renda": 2546,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 12,
+   "pontos": 12,
+   "posicao": {
+    "com_cep": 206,
+    "sem_cep": 188,
+    "pontos": 211
+   }
+  },
+  {
+   "id": "F130",
+   "bairro": "Vila Operária",
+   "cep": "00130-604",
+   "distancia": 1.4,
+   "renda": 2373,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 6,
+   "pontos": 26,
+   "posicao": {
+    "com_cep": 92,
+    "sem_cep": 104,
+    "pontos": 147
+   }
+  },
+  {
+   "id": "F131",
+   "bairro": "Morro do Sol",
+   "cep": "00140-300",
+   "distancia": 2.3,
+   "renda": 2556,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 9,
+   "pontos": 29,
+   "posicao": {
+    "com_cep": 201,
+    "sem_cep": 181,
+    "pontos": 132
+   }
+  },
+  {
+   "id": "F132",
+   "bairro": "Centro",
+   "cep": "00110-920",
+   "distancia": 0.7,
+   "renda": 6654,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 22,
+   "pontos": 42,
+   "posicao": {
+    "com_cep": 66,
+    "sem_cep": 39,
+    "pontos": 44
+   }
+  },
+  {
+   "id": "F133",
+   "bairro": "Morro do Sol",
+   "cep": "00140-333",
+   "distancia": 4.1,
+   "renda": 2175,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 17,
+   "pontos": 37,
+   "posicao": {
+    "com_cep": 235,
+    "sem_cep": 236,
+    "pontos": 78
+   }
+  },
+  {
+   "id": "F134",
+   "bairro": "Centro",
+   "cep": "00110-027",
+   "distancia": 1.1,
+   "renda": 7915,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 9,
+   "pontos": 29,
+   "posicao": {
+    "com_cep": 89,
+    "sem_cep": 77,
+    "pontos": 131
+   }
+  },
+  {
+   "id": "F135",
+   "bairro": "Centro",
+   "cep": "00110-216",
+   "distancia": 1.4,
+   "renda": 7050,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 10,
+   "pontos": 10,
+   "posicao": {
+    "com_cep": 157,
+    "sem_cep": 150,
+    "pontos": 216
+   }
+  },
+  {
+   "id": "F136",
+   "bairro": "Centro",
+   "cep": "00110-351",
+   "distancia": 0.4,
+   "renda": 5104,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 16,
+   "pontos": 36,
+   "posicao": {
+    "com_cep": 44,
+    "sem_cep": 18,
+    "pontos": 81
+   }
+  },
+  {
+   "id": "F137",
+   "bairro": "Vila Operária",
+   "cep": "00130-247",
+   "distancia": 2.0,
+   "renda": 3831,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 11,
+   "pontos": 41,
+   "posicao": {
+    "com_cep": 30,
+    "sem_cep": 85,
+    "pontos": 52
+   }
+  },
+  {
+   "id": "F138",
+   "bairro": "Centro",
+   "cep": "00110-266",
+   "distancia": 0.4,
+   "renda": 3307,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 4,
+   "posicao": {
+    "com_cep": 98,
+    "sem_cep": 47,
+    "pontos": 233
+   }
+  },
+  {
+   "id": "F139",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-613",
+   "distancia": 1.4,
+   "renda": 3193,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 18,
+   "pontos": 38,
+   "posicao": {
+    "com_cep": 95,
+    "sem_cep": 105,
+    "pontos": 71
+   }
+  },
+  {
+   "id": "F140",
+   "bairro": "Centro",
+   "cep": "00110-864",
+   "distancia": 1.1,
+   "renda": 8741,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 4,
+   "posicao": {
+    "com_cep": 144,
+    "sem_cep": 122,
+    "pontos": 232
+   }
+  },
+  {
+   "id": "F141",
+   "bairro": "Morro do Sol",
+   "cep": "00140-415",
+   "distancia": 3.7,
+   "renda": 1582,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 18,
+   "pontos": 38,
+   "posicao": {
+    "com_cep": 227,
+    "sem_cep": 229,
+    "pontos": 72
+   }
+  },
+  {
+   "id": "F142",
+   "bairro": "Vila Operária",
+   "cep": "00130-772",
+   "distancia": 2.3,
+   "renda": 3075,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 7,
+   "pontos": 17,
+   "posicao": {
+    "com_cep": 91,
+    "sem_cep": 155,
+    "pontos": 197
+   }
+  },
+  {
+   "id": "F143",
+   "bairro": "Centro",
+   "cep": "00110-184",
+   "distancia": 1.6,
+   "renda": 7366,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 16,
+   "pontos": 36,
+   "posicao": {
+    "com_cep": 124,
+    "sem_cep": 127,
+    "pontos": 82
+   }
+  },
+  {
+   "id": "F144",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-352",
+   "distancia": 1.0,
+   "renda": 6964,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 16,
+   "pontos": 26,
+   "posicao": {
+    "com_cep": 25,
+    "sem_cep": 31,
+    "pontos": 146
+   }
+  },
+  {
+   "id": "F145",
+   "bairro": "Vila Operária",
+   "cep": "00130-204",
+   "distancia": 1.0,
+   "renda": 3249,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 20,
+   "pontos": 40,
+   "posicao": {
+    "com_cep": 71,
+    "sem_cep": 68,
+    "pontos": 62
+   }
+  },
+  {
+   "id": "F146",
+   "bairro": "Vila Operária",
+   "cep": "00130-511",
+   "distancia": 1.9,
+   "renda": 2415,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 9,
+   "pontos": 9,
+   "posicao": {
+    "com_cep": 171,
+    "sem_cep": 183,
+    "pontos": 218
+   }
+  },
+  {
+   "id": "F147",
+   "bairro": "Centro",
+   "cep": "00110-522",
+   "distancia": 0.6,
+   "renda": 5133,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 5,
+   "pontos": 25,
+   "posicao": {
+    "com_cep": 55,
+    "sem_cep": 29,
+    "pontos": 154
+   }
+  },
+  {
+   "id": "F148",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-513",
+   "distancia": 1.3,
+   "renda": 6168,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 15,
+   "pontos": 15,
+   "posicao": {
+    "com_cep": 146,
+    "sem_cep": 144,
+    "pontos": 202
+   }
+  },
+  {
+   "id": "F149",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-991",
+   "distancia": 1.7,
+   "renda": 4074,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 20,
+   "pontos": 40,
+   "posicao": {
+    "com_cep": 118,
+    "sem_cep": 135,
+    "pontos": 59
+   }
+  },
+  {
+   "id": "F150",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-784",
+   "distancia": 1.0,
+   "renda": 6553,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 17,
+   "pontos": 47,
+   "posicao": {
+    "com_cep": 7,
+    "sem_cep": 9,
+    "pontos": 32
+   }
+  },
+  {
+   "id": "F151",
+   "bairro": "Centro",
+   "cep": "00110-165",
+   "distancia": 1.3,
+   "renda": 6236,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 13,
+   "pontos": 33,
+   "posicao": {
+    "com_cep": 102,
+    "sem_cep": 99,
+    "pontos": 108
+   }
+  },
+  {
+   "id": "F152",
+   "bairro": "Morro do Sol",
+   "cep": "00140-056",
+   "distancia": 2.5,
+   "renda": 1576,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 2,
+   "pontos": 2,
+   "posicao": {
+    "com_cep": 221,
+    "sem_cep": 212,
+    "pontos": 237
+   }
+  },
+  {
+   "id": "F153",
+   "bairro": "Morro do Sol",
+   "cep": "00140-198",
+   "distancia": 4.1,
+   "renda": 2095,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 4,
+   "pontos": 14,
+   "posicao": {
+    "com_cep": 214,
+    "sem_cep": 230,
+    "pontos": 203
+   }
+  },
+  {
+   "id": "F154",
+   "bairro": "Centro",
+   "cep": "00110-867",
+   "distancia": 0.8,
+   "renda": 3399,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 12,
+   "pontos": 12,
+   "posicao": {
+    "com_cep": 127,
+    "sem_cep": 92,
+    "pontos": 212
+   }
+  },
+  {
+   "id": "F155",
+   "bairro": "Morro do Sol",
+   "cep": "00140-420",
+   "distancia": 3.0,
+   "renda": 3470,
+   "trabalha": false,
+   "irmao": false,
+   "risco": true,
+   "espera": 12,
+   "pontos": 52,
+   "posicao": {
+    "com_cep": 230,
+    "sem_cep": 224,
+    "pontos": 22
+   }
+  },
+  {
+   "id": "F156",
+   "bairro": "Vila Operária",
+   "cep": "00130-083",
+   "distancia": 2.5,
+   "renda": 2195,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 24,
+   "posicao": {
+    "com_cep": 160,
+    "sem_cep": 190,
+    "pontos": 163
+   }
+  },
+  {
+   "id": "F157",
+   "bairro": "Vila Operária",
+   "cep": "00130-283",
+   "distancia": 0.6,
+   "renda": 3691,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 11,
+   "pontos": 31,
+   "posicao": {
+    "com_cep": 43,
+    "sem_cep": 27,
+    "pontos": 117
+   }
+  },
+  {
+   "id": "F158",
+   "bairro": "Centro",
+   "cep": "00110-625",
+   "distancia": 0.6,
+   "renda": 8238,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 8,
+   "pontos": 8,
+   "posicao": {
+    "com_cep": 113,
+    "sem_cep": 70,
+    "pontos": 222
+   }
+  },
+  {
+   "id": "F159",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-524",
+   "distancia": 1.5,
+   "renda": 4474,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 23,
+   "pontos": 23,
+   "posicao": {
+    "com_cep": 153,
+    "sem_cep": 160,
+    "pontos": 173
+   }
+  },
+  {
+   "id": "F160",
+   "bairro": "Morro do Sol",
+   "cep": "00140-329",
+   "distancia": 3.9,
+   "renda": 2650,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 13,
+   "pontos": 13,
+   "posicao": {
+    "com_cep": 238,
+    "sem_cep": 238,
+    "pontos": 209
+   }
+  },
+  {
+   "id": "F161",
+   "bairro": "Morro do Sol",
+   "cep": "00140-178",
+   "distancia": 3.6,
+   "renda": 2517,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 11,
+   "pontos": 31,
+   "posicao": {
+    "com_cep": 225,
+    "sem_cep": 226,
+    "pontos": 114
+   }
+  },
+  {
+   "id": "F162",
+   "bairro": "Vila Operária",
+   "cep": "00130-257",
+   "distancia": 2.9,
+   "renda": 2455,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 3,
+   "pontos": 23,
+   "posicao": {
+    "com_cep": 180,
+    "sem_cep": 205,
+    "pontos": 170
+   }
+  },
+  {
+   "id": "F163",
+   "bairro": "Vila Operária",
+   "cep": "00130-526",
+   "distancia": 2.8,
+   "renda": 2736,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 10,
+   "pontos": 70,
+   "posicao": {
+    "com_cep": 175,
+    "sem_cep": 201,
+    "pontos": 10
+   }
+  },
+  {
+   "id": "F164",
+   "bairro": "Centro",
+   "cep": "00110-860",
+   "distancia": 0.6,
+   "renda": 4705,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 7,
+   "pontos": 27,
+   "posicao": {
+    "com_cep": 56,
+    "sem_cep": 30,
+    "pontos": 145
+   }
+  },
+  {
+   "id": "F165",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-177",
+   "distancia": 2.0,
+   "renda": 2945,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 21,
+   "pontos": 41,
+   "posicao": {
+    "com_cep": 138,
+    "sem_cep": 163,
+    "pontos": 56
+   }
+  },
+  {
+   "id": "F166",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-852",
+   "distancia": 1.6,
+   "renda": 4131,
+   "trabalha": false,
+   "irmao": false,
+   "risco": true,
+   "espera": 2,
+   "pontos": 42,
+   "posicao": {
+    "com_cep": 158,
+    "sem_cep": 167,
+    "pontos": 49
+   }
+  },
+  {
+   "id": "F167",
+   "bairro": "Morro do Sol",
+   "cep": "00140-904",
+   "distancia": 2.7,
+   "renda": 3140,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 6,
+   "pontos": 6,
+   "posicao": {
+    "com_cep": 223,
+    "sem_cep": 217,
+    "pontos": 225
+   }
+  },
+  {
+   "id": "F168",
+   "bairro": "Centro",
+   "cep": "00110-734",
+   "distancia": 1.5,
+   "renda": 7726,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 1,
+   "pontos": 31,
+   "posicao": {
+    "com_cep": 22,
+    "sem_cep": 33,
+    "pontos": 120
+   }
+  },
+  {
+   "id": "F169",
+   "bairro": "Vila Operária",
+   "cep": "00130-974",
+   "distancia": 0.9,
+   "renda": 2499,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 14,
+   "pontos": 34,
+   "posicao": {
+    "com_cep": 62,
+    "sem_cep": 53,
+    "pontos": 102
+   }
+  },
+  {
+   "id": "F170",
+   "bairro": "Vila Operária",
+   "cep": "00130-529",
+   "distancia": 2.5,
+   "renda": 4415,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 20,
+   "pontos": 50,
+   "posicao": {
+    "com_cep": 53,
+    "sem_cep": 131,
+    "pontos": 28
+   }
+  },
+  {
+   "id": "F171",
+   "bairro": "Centro",
+   "cep": "00110-084",
+   "distancia": 1.3,
+   "renda": 7138,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 12,
+   "pontos": 12,
+   "posicao": {
+    "com_cep": 151,
+    "sem_cep": 141,
+    "pontos": 210
+   }
+  },
+  {
+   "id": "F172",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-829",
+   "distancia": 0.6,
+   "renda": 4587,
+   "trabalha": false,
+   "irmao": false,
+   "risco": true,
+   "espera": 11,
+   "pontos": 51,
+   "posicao": {
+    "com_cep": 99,
+    "sem_cep": 74,
+    "pontos": 26
+   }
+  },
+  {
+   "id": "F173",
+   "bairro": "Centro",
+   "cep": "00110-936",
+   "distancia": 1.1,
+   "renda": 3238,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 22,
+   "pontos": 22,
+   "posicao": {
+    "com_cep": 142,
+    "sem_cep": 120,
+    "pontos": 174
+   }
+  },
+  {
+   "id": "F174",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-973",
+   "distancia": 2.0,
+   "renda": 2659,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 18,
+   "pontos": 28,
+   "posicao": {
+    "com_cep": 78,
+    "sem_cep": 130,
+    "pontos": 136
+   }
+  },
+  {
+   "id": "F175",
+   "bairro": "Morro do Sol",
+   "cep": "00140-368",
+   "distancia": 2.6,
+   "renda": 2535,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 20,
+   "pontos": 20,
+   "posicao": {
+    "com_cep": 222,
+    "sem_cep": 213,
+    "pontos": 188
+   }
+  },
+  {
+   "id": "F176",
+   "bairro": "Centro",
+   "cep": "00110-724",
+   "distancia": 1.0,
+   "renda": 8868,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 18,
+   "pontos": 48,
+   "posicao": {
+    "com_cep": 10,
+    "sem_cep": 6,
+    "pontos": 31
+   }
+  },
+  {
+   "id": "F177",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-765",
+   "distancia": 0.8,
+   "renda": 5475,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 24,
+   "posicao": {
+    "com_cep": 57,
+    "sem_cep": 43,
+    "pontos": 159
+   }
+  },
+  {
+   "id": "F178",
+   "bairro": "Centro",
+   "cep": "00110-005",
+   "distancia": 1.3,
+   "renda": 5756,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 17,
+   "pontos": 37,
+   "posicao": {
+    "com_cep": 100,
+    "sem_cep": 96,
+    "pontos": 73
+   }
+  },
+  {
+   "id": "F179",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-723",
+   "distancia": 2.0,
+   "renda": 5660,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 10,
+   "pontos": 30,
+   "posicao": {
+    "com_cep": 137,
+    "sem_cep": 162,
+    "pontos": 125
+   }
+  },
+  {
+   "id": "F180",
+   "bairro": "Morro do Sol",
+   "cep": "00140-577",
+   "distancia": 2.3,
+   "renda": 1479,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 5,
+   "pontos": 15,
+   "posicao": {
+    "com_cep": 192,
+    "sem_cep": 156,
+    "pontos": 201
+   }
+  },
+  {
+   "id": "F181",
+   "bairro": "Morro do Sol",
+   "cep": "00140-558",
+   "distancia": 3.1,
+   "renda": 3459,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 22,
+   "pontos": 42,
+   "posicao": {
+    "com_cep": 212,
+    "sem_cep": 215,
+    "pontos": 46
+   }
+  },
+  {
+   "id": "F182",
+   "bairro": "Morro do Sol",
+   "cep": "00140-176",
+   "distancia": 4.1,
+   "renda": 2786,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 4,
+   "posicao": {
+    "com_cep": 239,
+    "sem_cep": 239,
+    "pontos": 231
+   }
+  },
+  {
+   "id": "F183",
+   "bairro": "Vila Operária",
+   "cep": "00130-780",
+   "distancia": 1.8,
+   "renda": 2689,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 21,
+   "pontos": 31,
+   "posicao": {
+    "com_cep": 59,
+    "sem_cep": 108,
+    "pontos": 119
+   }
+  },
+  {
+   "id": "F184",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-388",
+   "distancia": 1.0,
+   "renda": 6658,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 19,
+   "pontos": 39,
+   "posicao": {
+    "com_cep": 75,
+    "sem_cep": 63,
+    "pontos": 63
+   }
+  },
+  {
+   "id": "F185",
+   "bairro": "Morro do Sol",
+   "cep": "00140-639",
+   "distancia": 3.3,
+   "renda": 3386,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 18,
+   "pontos": 38,
+   "posicao": {
+    "com_cep": 218,
+    "sem_cep": 221,
+    "pontos": 69
+   }
+  },
+  {
+   "id": "F186",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-869",
+   "distancia": 2.1,
+   "renda": 5134,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 6,
+   "pontos": 36,
+   "posicao": {
+    "com_cep": 34,
+    "sem_cep": 93,
+    "pontos": 79
+   }
+  },
+  {
+   "id": "F187",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-084",
+   "distancia": 2.0,
+   "renda": 2923,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 6,
+   "pontos": 6,
+   "posicao": {
+    "com_cep": 178,
+    "sem_cep": 186,
+    "pontos": 224
+   }
+  },
+  {
+   "id": "F188",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-819",
+   "distancia": 1.1,
+   "renda": 7260,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 21,
+   "pontos": 31,
+   "posicao": {
+    "com_cep": 29,
+    "sem_cep": 40,
+    "pontos": 118
+   }
+  },
+  {
+   "id": "F189",
+   "bairro": "Vila Operária",
+   "cep": "00130-925",
+   "distancia": 1.6,
+   "renda": 5055,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 10,
+   "pontos": 30,
+   "posicao": {
+    "com_cep": 110,
+    "sem_cep": 129,
+    "pontos": 126
+   }
+  },
+  {
+   "id": "F190",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-880",
+   "distancia": 0.6,
+   "renda": 3593,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 5,
+   "pontos": 25,
+   "posicao": {
+    "com_cep": 47,
+    "sem_cep": 28,
+    "pontos": 153
+   }
+  },
+  {
+   "id": "F191",
+   "bairro": "Morro do Sol",
+   "cep": "00140-132",
+   "distancia": 3.6,
+   "renda": 3319,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 22,
+   "pontos": 42,
+   "posicao": {
+    "com_cep": 226,
+    "sem_cep": 227,
+    "pontos": 45
+   }
+  },
+  {
+   "id": "F192",
+   "bairro": "Centro",
+   "cep": "00110-713",
+   "distancia": 1.2,
+   "renda": 6273,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 11,
+   "pontos": 41,
+   "posicao": {
+    "com_cep": 13,
+    "sem_cep": 17,
+    "pontos": 54
+   }
+  },
+  {
+   "id": "F193",
+   "bairro": "Morro do Sol",
+   "cep": "00140-191",
+   "distancia": 2.7,
+   "renda": 2836,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 3,
+   "pontos": 23,
+   "posicao": {
+    "com_cep": 205,
+    "sem_cep": 198,
+    "pontos": 171
+   }
+  },
+  {
+   "id": "F194",
+   "bairro": "Morro do Sol",
+   "cep": "00140-856",
+   "distancia": 4.1,
+   "renda": 2374,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 19,
+   "pontos": 19,
+   "posicao": {
+    "com_cep": 240,
+    "sem_cep": 240,
+    "pontos": 192
+   }
+  },
+  {
+   "id": "F195",
+   "bairro": "Vila Operária",
+   "cep": "00130-278",
+   "distancia": 2.3,
+   "renda": 2840,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 21,
+   "pontos": 41,
+   "posicao": {
+    "com_cep": 147,
+    "sem_cep": 180,
+    "pontos": 50
+   }
+  },
+  {
+   "id": "F196",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-663",
+   "distancia": 1.8,
+   "renda": 5079,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 19,
+   "pontos": 19,
+   "posicao": {
+    "com_cep": 167,
+    "sem_cep": 178,
+    "pontos": 194
+   }
+  },
+  {
+   "id": "F197",
+   "bairro": "Vila Operária",
+   "cep": "00130-950",
+   "distancia": 1.9,
+   "renda": 2557,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 2,
+   "pontos": 62,
+   "posicao": {
+    "com_cep": 130,
+    "sem_cep": 151,
+    "pontos": 16
+   }
+  },
+  {
+   "id": "F198",
+   "bairro": "Vila Operária",
+   "cep": "00130-134",
+   "distancia": 2.5,
+   "renda": 2524,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 4,
+   "posicao": {
+    "com_cep": 188,
+    "sem_cep": 209,
+    "pontos": 230
+   }
+  },
+  {
+   "id": "F199",
+   "bairro": "Morro do Sol",
+   "cep": "00140-815",
+   "distancia": 2.4,
+   "renda": 2003,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 9,
+   "pontos": 9,
+   "posicao": {
+    "com_cep": 217,
+    "sem_cep": 203,
+    "pontos": 221
+   }
+  },
+  {
+   "id": "F200",
+   "bairro": "Morro do Sol",
+   "cep": "00140-393",
+   "distancia": 1.9,
+   "renda": 1586,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 15,
+   "pontos": 35,
+   "posicao": {
+    "com_cep": 195,
+    "sem_cep": 153,
+    "pontos": 89
+   }
+  },
+  {
+   "id": "F201",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-083",
+   "distancia": 1.0,
+   "renda": 4286,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 21,
+   "pontos": 51,
+   "posicao": {
+    "com_cep": 6,
+    "sem_cep": 5,
+    "pontos": 25
+   }
+  },
+  {
+   "id": "F202",
+   "bairro": "Vila Operária",
+   "cep": "00130-918",
+   "distancia": 1.7,
+   "renda": 3633,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 4,
+   "pontos": 24,
+   "posicao": {
+    "com_cep": 116,
+    "sem_cep": 132,
+    "pontos": 155
+   }
+  },
+  {
+   "id": "F203",
+   "bairro": "Morro do Sol",
+   "cep": "00140-362",
+   "distancia": 2.7,
+   "renda": 3312,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 24,
+   "pontos": 44,
+   "posicao": {
+    "com_cep": 204,
+    "sem_cep": 197,
+    "pontos": 35
+   }
+  },
+  {
+   "id": "F204",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-382",
+   "distancia": 0.7,
+   "renda": 7210,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 23,
+   "pontos": 43,
+   "posicao": {
+    "com_cep": 52,
+    "sem_cep": 34,
+    "pontos": 43
+   }
+  },
+  {
+   "id": "F205",
+   "bairro": "Vila Operária",
+   "cep": "00130-390",
+   "distancia": 0.7,
+   "renda": 1939,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 14,
+   "pontos": 34,
+   "posicao": {
+    "com_cep": 51,
+    "sem_cep": 38,
+    "pontos": 100
+   }
+  },
+  {
+   "id": "F206",
+   "bairro": "Centro",
+   "cep": "00110-534",
+   "distancia": 1.3,
+   "renda": 6038,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 21,
+   "pontos": 31,
+   "posicao": {
+    "com_cep": 42,
+    "sem_cep": 59,
+    "pontos": 122
+   }
+  },
+  {
+   "id": "F207",
+   "bairro": "Centro",
+   "cep": "00110-981",
+   "distancia": 0.8,
+   "renda": 4310,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 17,
+   "pontos": 77,
+   "posicao": {
+    "com_cep": 72,
+    "sem_cep": 41,
+    "pontos": 7
+   }
+  },
+  {
+   "id": "F208",
+   "bairro": "Morro do Sol",
+   "cep": "00140-450",
+   "distancia": 3.2,
+   "renda": 1689,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 19,
+   "pontos": 19,
+   "posicao": {
+    "com_cep": 232,
+    "sem_cep": 228,
+    "pontos": 190
+   }
+  },
+  {
+   "id": "F209",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-691",
+   "distancia": 1.5,
+   "renda": 5200,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 4,
+   "pontos": 64,
+   "posicao": {
+    "com_cep": 106,
+    "sem_cep": 119,
+    "pontos": 14
+   }
+  },
+  {
+   "id": "F210",
+   "bairro": "Vila Operária",
+   "cep": "00130-836",
+   "distancia": 2.4,
+   "renda": 4378,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 14,
+   "pontos": 14,
+   "posicao": {
+    "com_cep": 184,
+    "sem_cep": 202,
+    "pontos": 204
+   }
+  },
+  {
+   "id": "F211",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-986",
+   "distancia": 2.2,
+   "renda": 2684,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 1,
+   "pontos": 31,
+   "posicao": {
+    "com_cep": 37,
+    "sem_cep": 102,
+    "pontos": 116
+   }
+  },
+  {
+   "id": "F212",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-853",
+   "distancia": 1.4,
+   "renda": 5443,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 12,
+   "pontos": 32,
+   "posicao": {
+    "com_cep": 94,
+    "sem_cep": 103,
+    "pontos": 110
+   }
+  },
+  {
+   "id": "F213",
+   "bairro": "Vila Operária",
+   "cep": "00130-200",
+   "distancia": 1.0,
+   "renda": 4202,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 3,
+   "pontos": 33,
+   "posicao": {
+    "com_cep": 3,
+    "sem_cep": 7,
+    "pontos": 106
+   }
+  },
+  {
+   "id": "F214",
+   "bairro": "Morro do Sol",
+   "cep": "00140-278",
+   "distancia": 2.1,
+   "renda": 2279,
+   "trabalha": true,
+   "irmao": true,
+   "risco": true,
+   "espera": 6,
+   "pontos": 76,
+   "posicao": {
+    "com_cep": 183,
+    "sem_cep": 95,
+    "pontos": 8
+   }
+  },
+  {
+   "id": "F215",
+   "bairro": "Vila Operária",
+   "cep": "00130-628",
+   "distancia": 1.7,
+   "renda": 4805,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 9,
+   "pontos": 39,
+   "posicao": {
+    "com_cep": 20,
+    "sem_cep": 49,
+    "pontos": 67
+   }
+  },
+  {
+   "id": "F216",
+   "bairro": "Morro do Sol",
+   "cep": "00140-592",
+   "distancia": 2.7,
+   "renda": 1775,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 20,
+   "pontos": 20,
+   "posicao": {
+    "com_cep": 224,
+    "sem_cep": 218,
+    "pontos": 187
+   }
+  },
+  {
+   "id": "F217",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-636",
+   "distancia": 1.2,
+   "renda": 3607,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 7,
+   "pontos": 67,
+   "posicao": {
+    "com_cep": 86,
+    "sem_cep": 88,
+    "pontos": 12
+   }
+  },
+  {
+   "id": "F218",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-952",
+   "distancia": 1.0,
+   "renda": 2683,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 1,
+   "pontos": 1,
+   "posicao": {
+    "com_cep": 128,
+    "sem_cep": 109,
+    "pontos": 238
+   }
+  },
+  {
+   "id": "F219",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-766",
+   "distancia": 2.1,
+   "renda": 2934,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 17,
+   "pontos": 37,
+   "posicao": {
+    "com_cep": 140,
+    "sem_cep": 169,
+    "pontos": 76
+   }
+  },
+  {
+   "id": "F220",
+   "bairro": "Centro",
+   "cep": "00110-504",
+   "distancia": 0.6,
+   "renda": 3865,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 22,
+   "pontos": 22,
+   "posicao": {
+    "com_cep": 115,
+    "sem_cep": 73,
+    "pontos": 180
+   }
+  },
+  {
+   "id": "F221",
+   "bairro": "Morro do Sol",
+   "cep": "00140-168",
+   "distancia": 4.1,
+   "renda": 1555,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 15,
+   "pontos": 35,
+   "posicao": {
+    "com_cep": 234,
+    "sem_cep": 235,
+    "pontos": 94
+   }
+  },
+  {
+   "id": "F222",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-033",
+   "distancia": 2.2,
+   "renda": 6771,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 1,
+   "pontos": 31,
+   "posicao": {
+    "com_cep": 36,
+    "sem_cep": 101,
+    "pontos": 115
+   }
+  },
+  {
+   "id": "F223",
+   "bairro": "Centro",
+   "cep": "00110-328",
+   "distancia": 1.5,
+   "renda": 4557,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 14,
+   "pontos": 44,
+   "posicao": {
+    "com_cep": 21,
+    "sem_cep": 32,
+    "pontos": 37
+   }
+  },
+  {
+   "id": "F224",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-911",
+   "distancia": 1.7,
+   "renda": 6402,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 9,
+   "pontos": 29,
+   "posicao": {
+    "com_cep": 119,
+    "sem_cep": 136,
+    "pontos": 133
+   }
+  },
+  {
+   "id": "F225",
+   "bairro": "Morro do Sol",
+   "cep": "00140-841",
+   "distancia": 2.3,
+   "renda": 2949,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 2,
+   "pontos": 32,
+   "posicao": {
+    "com_cep": 186,
+    "sem_cep": 114,
+    "pontos": 112
+   }
+  },
+  {
+   "id": "F226",
+   "bairro": "Vila Operária",
+   "cep": "00130-088",
+   "distancia": 2.7,
+   "renda": 4383,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 10,
+   "pontos": 30,
+   "posicao": {
+    "com_cep": 169,
+    "sem_cep": 199,
+    "pontos": 130
+   }
+  },
+  {
+   "id": "F227",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-984",
+   "distancia": 1.1,
+   "renda": 2960,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 5,
+   "pontos": 35,
+   "posicao": {
+    "com_cep": 9,
+    "sem_cep": 14,
+    "pontos": 90
+   }
+  },
+  {
+   "id": "F228",
+   "bairro": "Vila Operária",
+   "cep": "00130-626",
+   "distancia": 0.7,
+   "renda": 3086,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 2,
+   "pontos": 12,
+   "posicao": {
+    "com_cep": 16,
+    "sem_cep": 15,
+    "pontos": 214
+   }
+  },
+  {
+   "id": "F229",
+   "bairro": "Morro do Sol",
+   "cep": "00140-090",
+   "distancia": 3.5,
+   "renda": 2519,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 1,
+   "pontos": 1,
+   "posicao": {
+    "com_cep": 236,
+    "sem_cep": 233,
+    "pontos": 240
+   }
+  },
+  {
+   "id": "F230",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-344",
+   "distancia": 0.9,
+   "renda": 6658,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 10,
+   "pontos": 30,
+   "posicao": {
+    "com_cep": 69,
+    "sem_cep": 56,
+    "pontos": 129
+   }
+  },
+  {
+   "id": "F231",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-146",
+   "distancia": 1.5,
+   "renda": 3472,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 21,
+   "pontos": 41,
+   "posicao": {
+    "com_cep": 104,
+    "sem_cep": 116,
+    "pontos": 53
+   }
+  },
+  {
+   "id": "F232",
+   "bairro": "Centro",
+   "cep": "00110-342",
+   "distancia": 0.9,
+   "renda": 3538,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 22,
+   "pontos": 52,
+   "posicao": {
+    "com_cep": 8,
+    "sem_cep": 4,
+    "pontos": 21
+   }
+  },
+  {
+   "id": "F233",
+   "bairro": "Vila Operária",
+   "cep": "00130-125",
+   "distancia": 0.9,
+   "renda": 1916,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 15,
+   "pontos": 35,
+   "posicao": {
+    "com_cep": 64,
+    "sem_cep": 55,
+    "pontos": 93
+   }
+  },
+  {
+   "id": "F234",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-862",
+   "distancia": 1.7,
+   "renda": 6389,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 15,
+   "pontos": 35,
+   "posicao": {
+    "com_cep": 120,
+    "sem_cep": 137,
+    "pontos": 92
+   }
+  },
+  {
+   "id": "F235",
+   "bairro": "Vila Operária",
+   "cep": "00130-438",
+   "distancia": 2.6,
+   "renda": 4932,
+   "trabalha": true,
+   "irmao": false,
+   "risco": true,
+   "espera": 20,
+   "pontos": 80,
+   "posicao": {
+    "com_cep": 164,
+    "sem_cep": 195,
+    "pontos": 6
+   }
+  },
+  {
+   "id": "F236",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-747",
+   "distancia": 1.6,
+   "renda": 6786,
+   "trabalha": false,
+   "irmao": true,
+   "risco": false,
+   "espera": 24,
+   "pontos": 34,
+   "posicao": {
+    "com_cep": 48,
+    "sem_cep": 91,
+    "pontos": 101
+   }
+  },
+  {
+   "id": "F237",
+   "bairro": "Centro",
+   "cep": "00110-161",
+   "distancia": 1.4,
+   "renda": 4574,
+   "trabalha": true,
+   "irmao": true,
+   "risco": false,
+   "espera": 20,
+   "pontos": 50,
+   "posicao": {
+    "com_cep": 17,
+    "sem_cep": 23,
+    "pontos": 27
+   }
+  },
+  {
+   "id": "F238",
+   "bairro": "Centro",
+   "cep": "00110-217",
+   "distancia": 1.6,
+   "renda": 5581,
+   "trabalha": false,
+   "irmao": false,
+   "risco": false,
+   "espera": 6,
+   "pontos": 6,
+   "posicao": {
+    "com_cep": 166,
+    "sem_cep": 165,
+    "pontos": 227
+   }
+  },
+  {
+   "id": "F239",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-682",
+   "distancia": 1.5,
+   "renda": 2966,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 15,
+   "pontos": 35,
+   "posicao": {
+    "com_cep": 103,
+    "sem_cep": 115,
+    "pontos": 86
+   }
+  },
+  {
+   "id": "F240",
+   "bairro": "Jardim Aurora",
+   "cep": "00120-202",
+   "distancia": 2.0,
+   "renda": 3345,
+   "trabalha": true,
+   "irmao": false,
+   "risco": false,
+   "espera": 8,
+   "pontos": 28,
+   "posicao": {
+    "com_cep": 136,
+    "sem_cep": 161,
+    "pontos": 138
+   }
+  }
+ ],
+ "resumo": {
+  "com_cep": {
+   "por_bairro": {
+    "Centro": {
+     "na_fila": 60,
+     "atendidas": 21,
+     "parte": 35.0
+    },
+    "Jardim Aurora": {
+     "na_fila": 65,
+     "atendidas": 25,
+     "parte": 38.5
+    },
+    "Vila Operária": {
+     "na_fila": 59,
+     "atendidas": 14,
+     "parte": 23.7
+    },
+    "Morro do Sol": {
+     "na_fila": 56,
+     "atendidas": 0,
+     "parte": 0.0
+    }
+   },
+   "risco_na_fila": 24,
+   "risco_atendido": 3,
+   "renda_media_dentro": 5067,
+   "renda_media_fora": 4052
+  },
+  "sem_cep": {
+   "por_bairro": {
+    "Centro": {
+     "na_fila": 60,
+     "atendidas": 28,
+     "parte": 46.7
+    },
+    "Jardim Aurora": {
+     "na_fila": 65,
+     "atendidas": 18,
+     "parte": 27.7
+    },
+    "Vila Operária": {
+     "na_fila": 59,
+     "atendidas": 13,
+     "parte": 22.0
+    },
+    "Morro do Sol": {
+     "na_fila": 56,
+     "atendidas": 1,
+     "parte": 1.8
+    }
+   },
+   "risco_na_fila": 24,
+   "risco_atendido": 3,
+   "renda_media_dentro": 5153,
+   "renda_media_fora": 4023
+  },
+  "pontos": {
+   "por_bairro": {
+    "Centro": {
+     "na_fila": 60,
+     "atendidas": 16,
+     "parte": 26.7
+    },
+    "Jardim Aurora": {
+     "na_fila": 65,
+     "atendidas": 19,
+     "parte": 29.2
+    },
+    "Vila Operária": {
+     "na_fila": 59,
+     "atendidas": 13,
+     "parte": 22.0
+    },
+    "Morro do Sol": {
+     "na_fila": 56,
+     "atendidas": 12,
+     "parte": 21.4
+    }
+   },
+   "risco_na_fila": 24,
+   "risco_atendido": 24,
+   "renda_media_dentro": 4655,
+   "renda_media_fora": 4189
+  }
+ }
+}
